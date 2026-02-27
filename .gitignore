@@ -1,0 +1,8 @@
+.env
+.tmp
+.DS_Store
+__pycache__
+client_secrets.json
+token.json
+credentials.json
+*.pyc

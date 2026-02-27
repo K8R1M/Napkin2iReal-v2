@@ -1,0 +1,10 @@
+google-generativeai
+python-telegram-bot
+supabase
+modal
+gspread
+python-dotenv
+pillow
+requests
+opencv-python
+numpy

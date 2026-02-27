@@ -1,0 +1,46 @@
+{
+  "debug": {
+    "phase_1_structure": {
+      "lines": 2,
+      "bars_per_line": 4,
+      "total_bars": 8
+    },
+    "phase_2_chords_per_bar": [
+      "Bar 1: 1 chord (Eb^7)",
+      "Bar 2: 1 chord (Ab7)",
+      "Bar 3: 1 chord (G-11)",
+      "Bar 4: 1 chord (C7sus)",
+      "Bar 5: 1 chord (F-9)",
+      "Bar 6: 1 chord (Bb13)",
+      "Bar 7: 1 chord (Eb^#11)",
+      "Bar 8: 1 chord (C7#9)"
+    ],
+    "quality_symbols_found": [
+      "Bar 1: Saw TRIANGLE -> ^",
+      "Bar 3: Saw DASH -> -",
+      "Bar 5: Saw DASH -> -",
+      "Bar 7: Saw TRIANGLE -> ^"
+    ],
+    "markers_detected": [
+      "Line 1: Marker A before Bar 1",
+      "Line 2: Marker B before Bar 5"
+    ],
+    "phase_3_identifications": "NONE",
+    "structure": "Start repeat bar 1, end repeat bar 4. Start repeat bar 5, end repeat bar 8."
+  },
+  "title": "WHAT TIME",
+  "composer": "Unknown",
+  "style": "Swing",
+  "key": "C",
+  "tempo": null,
+  "music": "{ *AEb^7   |Ab7    |G-11   |C7sus  }{ *BF-9    |Bb13   |Eb^7#11|C7#9   }",
+  "metadata": {
+    "model_used": "gemini-2.5-flash",
+    "timestamp": 1768927728.4315228,
+    "usage": {
+      "prompt_tokens": 4771,
+      "candidate_tokens": 432,
+      "total_tokens": 8525
+    }
+  }
+}
